@@ -1,4 +1,4 @@
-# Snappy — Media Downloader for Windows
+# Snappy: Media Downloader for Windows
 
 Snappy is a desktop media downloader for Windows. Paste a link, pick the quality, and it saves the video or the audio. No ads, no pop-ups, no accounts, no tracking.
 
