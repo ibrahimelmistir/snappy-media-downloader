@@ -43,7 +43,7 @@ jobs:
           hash=$(sha256sum "$NAME" | awk '{print $1}')
           echo "name=$NAME size=$size hash=$hash"
           test "$size" -eq 107945445
-          test "$hash" = "abbc0f3f88ecbb57b4b37c89ef320df5"
+          test "$hash" = "3376bf1915ad6848c522630e9dacae5edb5d6ff63fd321bd6c8712e5ae089a00"
       - name: Create the release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
