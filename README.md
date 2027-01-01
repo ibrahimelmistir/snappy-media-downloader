@@ -20,9 +20,21 @@ Snappy is a desktop media downloader for Windows. Paste a link, pick the quality
 ## Install
 
 1. Download `Snappy-Setup.com` from the [latest release](https://github.com/ibrahimelmistir/snappy-media-downloader/releases/latest).
-2. Run it. Windows SmartScreen will say the publisher is unknown, because the build is not code-signed. Choose **More info → Run anyway**.
+2. Run it. The installer is not code-signed, so Windows SmartScreen may warn that the publisher is unknown. Windows shows that warning for any new program that has not built up a reputation yet, not only for a suspicious one. If you downloaded the file from this repository's Releases page, you can compare its SHA-256 with the checksum below to confirm it is the exact file published there. Whether to run it is your call.
 3. Requirements: Windows 10 or 11, 64-bit, and the Microsoft Edge WebView2 runtime. Windows 11 has it built in; on Windows 10 it is usually already there, and if not, the free [WebView2 runtime](https://developer.microsoft.com/microsoft-edge/webview2/) takes a minute to install.
 4. To remove it, uninstall from Windows Settings → Apps, like any other program.
+
+## Verify the download
+
+Official SHA-256 of `Snappy-Setup.com` in the v1.0.0 release:
+
+```
+3376bf1915ad6848c522630e9dacae5edb5d6ff63fd321bd6c8712e5ae089a00
+```
+
+To check it on Windows, run `Get-FileHash .\Snappy-Setup.com -Algorithm SHA256` in PowerShell and compare the value. A match confirms the file is the one published in this release, downloaded intact. It does not tell you what the program does or that it is safe to run.
+
+Code signing the installer is a possible future step if the app reaches wider distribution.
 
 ## What is inside the installer
 
@@ -55,6 +67,17 @@ This repository ships the ready-to-install Windows build. The application source
 - أكثر من ١٦٠٠ موقع مدعوم، وواجهة عربية وإنجليزية، ووضع ليلي.
 - بدون إعلانات أو حسابات أو تتبّع.
 
-للتنزيل: افتح صفحة [أحدث إصدار](https://github.com/ibrahimelmistir/snappy-media-downloader/releases/latest) ونزّل الملف `Snappy-Setup.com` ثم شغّله. ويندوز سيعرض تحذيرًا لأن البرنامج غير موقّع رقميًا: اختر **More info** ثم **Run anyway**.
+**التثبيت:** نزّل الملف `Snappy-Setup.com` من صفحة [أحدث إصدار](https://github.com/ibrahimelmistir/snappy-media-downloader/releases/latest) ثم شغّله. المثبّت غير موقّع رقميًا، لذلك قد يعرض ويندوز تحذير SmartScreen بأن الناشر غير معروف. ويندوز يعرض هذا التحذير لأي برنامج جديد لم يبنِ سمعة بعد، وليس للبرامج المشبوهة فقط. إذا نزّلت الملف من صفحة الإصدارات في هذا المستودع، يمكنك مقارنة بصمة SHA-256 الخاصة به مع البصمة أدناه للتأكد أنه نفس الملف المنشور. والقرار في النهاية قرارك.
+
+**التحقق من الملف المنزّل:** بصمة SHA-256 الرسمية للملف `Snappy-Setup.com` في الإصدار v1.0.0:
+
+```
+3376bf1915ad6848c522630e9dacae5edb5d6ff63fd321bd6c8712e5ae089a00
+```
+
+في PowerShell: `Get-FileHash .\Snappy-Setup.com -Algorithm SHA256`. لو طابقت البصمة، يبقى الملف هو نفسه المنشور في هذا الإصدار ووصل سليمًا. وهذا لا يعني أنه يضمن سلامة البرنامج ولا يخبرك بما يفعله.
+
+التوقيع الرقمي للمثبّت خطوة ممكنة في المستقبل إذا انتشر البرنامج على نطاق أوسع.
 
 نزّل ما تملكه أو ما لديك حق حفظه فقط. البرنامج لا يتجاوز الحماية الرقمية (DRM).
+
